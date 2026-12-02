@@ -26,3 +26,12 @@ h2{
 .btn {
     background-color: teal; }
 }
+.author {
+    font-size: 16px;
+    font-style: italic;
+    color: black;
+}
+body {
+  font-family: "Georgia", serif;
+  font-size: 18px;
+}
