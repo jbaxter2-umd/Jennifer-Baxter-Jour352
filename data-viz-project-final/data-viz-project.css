@@ -82,9 +82,10 @@ body {
     padding: 6px;
 }
 .baxter2{
-font: 50px Georgia, serif;
-color: rgb(225, 72, 136);
-    font-style: bold;
+  font-family: "Georgia", serif;
+  font-size: clamp(32px, 7 vw, 50px); 
+  font-weight: bold;
+  color: rgb(225, 72, 136);
     margin: 0;
     padding: 0;
     line-height: 1;
@@ -159,4 +160,17 @@ color: rgb(225, 72, 136);
   }
   .text-column h3 a:hover {
     color: rgb(192, 70, 91);
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+  }
+
+  .reveal.show {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacityL 1; transform: none; transition: none; }
   }

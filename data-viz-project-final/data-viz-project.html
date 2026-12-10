@@ -386,5 +386,23 @@
        </div>
      </footer>
 
+<script>
+  const items = document.querySelectorAll('.container p, .story-photo, iframe');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  items.forEach(item => {
+    item.classList.add('reveal');
+    observer.observe(item);
+  });
+</script>
+
 </body>
 </html>
