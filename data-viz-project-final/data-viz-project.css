@@ -147,4 +147,5 @@ color: rgb(225, 72, 136);
     line-height: 1.8;
     margin-bottom: 20px;
   }
-  
+  .hero-overlay { pointer-events: none; }
+  .hero-overlay a { pointer-events: auto; }
