@@ -64,3 +64,34 @@ body {
   .banner-img { height: 320px; }
   .hero-overlay h1 { font-size: 1.5rem; }
 }
+.baxter{
+    height: auto;
+    text-align: center;
+        border: 8px solid pink;
+        background-color: rgb(255, 230, 234);
+    border-top: 8px solid pink;
+    border-bottom: 8px solid pink;
+    padding: 12px;
+}
+.baxter2{
+font: 100px Georgia, serif;
+color: rgb(225, 72, 136);
+    font-style: bold;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+.date {
+    font-size: 30px;
+    color: rgb(225, 72, 136);
+    margin: 0;
+    letter-spacing: normal;
+    padding: 0;
+}
+.goodstuff {
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(225, 72, 136);
+    letter-spacing: normal;
+    margin: 0;
+}
