@@ -66,15 +66,19 @@ body {
 }
 .baxter{
     height: auto;
+    display: grid; 
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
     text-align: center;
         border: 8px solid pink;
         background-color: rgb(255, 230, 234);
     border-top: 8px solid pink;
     border-bottom: 8px solid pink;
-    padding: 12px;
+    padding: 6px;
 }
 .baxter2{
-font: 100px Georgia, serif;
+font: 50px Georgia, serif;
 color: rgb(225, 72, 136);
     font-style: bold;
     margin: 0;
@@ -82,16 +86,20 @@ color: rgb(225, 72, 136);
     line-height: 1;
 }
 .date {
-    font-size: 30px;
+    font-size: 15px;
     color: rgb(225, 72, 136);
     margin: 0;
     letter-spacing: normal;
     padding: 0;
 }
 .goodstuff {
-    font-size: 30px;
+    font-size: 15px;
     font-style: italic;
     color: rgb(225, 72, 136);
     letter-spacing: normal;
     margin: 0;
 }
+@media (max-width: 768px) {
+  .baxter { grid-template-columns: 1fr; }
+    .baxter2 { order: -1; }
+  }
