@@ -153,3 +153,10 @@ color: rgb(225, 72, 136);
   }
   .hero-overlay { pointer-events: none; }
   .hero-overlay a { pointer-events: auto; }
+  
+  .text-column h3 a {
+    color: rgb(225, 72, 136);
+  }
+  .text-column h3 a:hover {
+    color: rgb(192, 70, 91);
+  }
